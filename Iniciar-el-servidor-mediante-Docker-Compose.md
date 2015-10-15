@@ -13,19 +13,17 @@ Puedes ver al guia de instalación de Docker para los distintos O.S en los sigui
 
 ## Iniciar el servidor
 Para iniciar el servidor debes seguir los siguientes pasos:
-1. Inicia una consola de Docker, en las guías de instalación hay una pequeña introducción de docker, para iniciarlo y usarlo.
-2. Para iniciar el servidor, en la carpeta principal del servidor escribe el siguiente comando - el flag _-d_ hace que corra en segundo plano se puede omitir -, esta acción puede llevar cierto tiempo la primera vez que se realiza (puesto que tiene que descargar todo la maquina virtual y mongoDB, alrededor de 1GB):
 
+1. Inicia una consola de Docker, en las guías de instalación hay una pequeña introducción de docker, para iniciarlo y usarlo.
+
+2. Para iniciar el servidor, en la carpeta principal del servidor escribe el siguiente comando - el flag _-d_ hace que corra en segundo plano se puede omitir -, esta acción puede llevar cierto tiempo la primera vez que se realiza (puesto que tiene que descargar todo la maquina virtual y mongoDB, alrededor de 1GB):
 ```
 $> docker-compose up -d
 ```
-
 3. Comprueba la ip de Docker mediante el siguiente comando:
-
 ```
 $> docker-machine ip default
 ```
-
 4. En los ficheros de configuración de la APP móvil remplaza la ip del servidor por la devuelta por el comando anterior (e.g.: 192.168.99.100) y el puerto por el 8080
 
 ## Pasar test
