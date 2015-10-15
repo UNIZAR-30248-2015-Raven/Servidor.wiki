@@ -26,7 +26,7 @@ Para la creación la aplicación móvil deberá realizar los siguientes pasos:
 
 Ejemplo de fichero JSON con la información para crear un usuario:
 
-```JSON
+```
 {
 	tlf: "000000000",
 	email: "test@test.com",
@@ -37,7 +37,7 @@ Ejemplo de fichero JSON con la información para crear un usuario:
 	contacto: {
 		nombre: "River",
 		apellidos: "Song",
-              tlf: "111111111"
+		tlf: "111111111"
        }
 }
 ```
