@@ -7,12 +7,7 @@ A la hora de realizar la comunicación entre la aplicación Android y el servido
 1. La comunicación se realizara sobre el protocolo HTTP.
 2. El envió de datos se realizaran mediante JSON.
 3. Las peticiones se harán a métodos POST.
-4. El servidor podrá devolver uno de los siguientes código:
-
-	1. 200: Todo ha ido bien.
-	2. 400: Algunos de los campos del JSON enviado estan mal formados.
-	3. 406: Algunos de los campos del JSON son nulos.
-
+4. El servidor podrá devolverá códigos HTTP acompañados de un JSON, en caso de devolver información, al cliente. Estos códigos pueden cambiar según la petición.
 
 ## Creación de usuario
 Para la creación la aplicación móvil deberá realizar los siguientes pasos:
