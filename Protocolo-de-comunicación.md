@@ -24,6 +24,24 @@ Para la creación la aplicación móvil deberá realizar los siguientes pasos:
 	2. 400: Alguno de los campos no es correcto.
 	3. 406: Hay algun campo nulo del servidor.
 
+El JSON con la información cuenta con los siguientes campos:
+```
+{
+	tlf: -String con el teléfono del usuario-,
+	email: -String con el correo del usuario-,
+	nombre: -String con el nombre del usuario-,
+	apellido: -String con el apellido del usuario-,
+	pass: -String con la contraseña codificada del usuario-,
+	nacimiento: -fecha de nacimiento en ms del usuario-,
+	info: -String con la información medica del usuario-,
+	contacto: {
+		nombre: -String con el nombre del contacto del usuario-,
+		apellidos: -String con el apellido del contacto del usuario-,
+		tlf: -String con el teléfono del usuario-
+	}
+}
+```
+
 Ejemplo de fichero JSON con la información para crear un usuario:
 
 ```
@@ -32,12 +50,16 @@ Ejemplo de fichero JSON con la información para crear un usuario:
 	email: "test@test.com",
 	nombre: "Doctor",
 	apellido: "Who",
+	pass: "asdfadfadsfadfad",
 	nacimiento: -fecha de nacimeinto en ms desde 1980-,
 	info: "The Doctor is a Time Lord from the planet of Gallifrey who travels through time and space",
 	contacto: {
 		nombre: "River",
 		apellidos: "Song",
 		tlf: "111111111"
-       }
+	}
 }
 ```
+
+Esquema con el protocolo cliente servidor:
+![](https://github.com/UNIZAR-30248-2015-Raven/Servidor/blob/master/doc/img/creacion_usuario.png?raw=true)
